@@ -51,19 +51,19 @@
 <div class="container">
   <header>
     <h1>📊 台股上市櫃波段雷達（駕馭交易定式）</h1>
-    <div class="meta">資料日期：2026-12-23 ｜ 掃描 1003 檔 ｜ 更新時間：2026-12-24 00:00 (UTC+8)</div>
+    <div class="meta">資料日期：2026-12-24 ｜ 掃描 610 檔 ｜ 更新時間：2026-12-24 23:56 (UTC+8)</div>
   </header>
 
   <div class="market-bar">
-    <div><strong>加權指數 (^TWII)</strong>：37,271.13 (-5.69%) ｜ 月線：38,963 ｜ 季線：42,970</div>
+    <div><strong>加權指數 (^TWII)</strong>：38,040.02 (+2.06%) ｜ 月線：38,931 ｜ 季線：42,645</div>
     <span class="badge bear">空頭趨勢（嚴控部位、切勿逢低攤平）</span>
   </div>
 
   <div class="controls">
     <div class="tabs">
-      <button class="tab-btn active" onclick="showTab('fire', this)">🔥 擠牌點火・帶量 (2)</button>
-      <button class="tab-btn" onclick="showTab('sq', this)">⏳ 擠牌蓄勢・量縮 (0)</button>
-      <button class="tab-btn" onclick="showTab('prop', this)">🚀 推進器拉回 (15)</button>
+      <button class="tab-btn active" onclick="showTab('fire', this)">🔥 擠牌點火・帶量 (1)</button>
+      <button class="tab-btn" onclick="showTab('sq', this)">⏳ 擠牌蓄勢・量縮 (1)</button>
+      <button class="tab-btn" onclick="showTab('prop', this)">🚀 推進器拉回 (17)</button>
     </div>
     <div class="filters">
       <button class="flt-btn active" onclick="filterMarket('ALL', this)">全部</button>
@@ -76,30 +76,17 @@
     <table>
       <thead><tr><th>個股</th><th>收盤價</th><th>漲跌幅</th><th>當日成交額 (50日均額｜量比)</th><th>距 21EMA</th><th>參考停損</th><th>圖表</th></tr></thead>
       <tbody>
-            <tr data-market="TPEX">
-                <td>
-                  <span class="mkt tpex">上櫃</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:4147" target="_blank" class="stock-link"><strong>4147</strong> 中裕</a> <span class="tag warn">⚠️ 正乖離大</span>
-                </td>
-                <td>72.4</td>
-                <td class="up">+3.72%</td>
-                <td>6.61 億 <span class="sub">(50日均 8,498 萬｜量比 6.51x)</span></td>
-                <td>2.92 ATR</td>
-                <td class="stop">63.84</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:4147" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
             <tr data-market="TWSE">
                 <td>
                   <span class="mkt twse">上市</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:1215" target="_blank" class="stock-link"><strong>1215</strong> 卜蜂</a>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2504" target="_blank" class="stock-link"><strong>2504</strong> 國產</a>
                 </td>
-                <td>107.5</td>
-                <td class="">+0.00%</td>
-                <td>1.07 億 <span class="sub">(50日均 6,412 萬｜量比 1.62x)</span></td>
-                <td>1.6 ATR</td>
-                <td class="stop">103.13</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:1215" target="_blank" class="btn">看圖</a></td>
+                <td>33.5</td>
+                <td class="up">+1.52%</td>
+                <td>6,399 萬 <span class="sub">(50日均 6,115 萬｜量比 1.0x)</span></td>
+                <td>1.8 ATR</td>
+                <td class="stop">31.99</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2504" target="_blank" class="btn">看圖</a></td>
             </tr></tbody>
     </table>
   </div>
@@ -107,7 +94,19 @@
   <div id="sq" class="panel">
     <table>
       <thead><tr><th>個股</th><th>收盤價</th><th>漲跌幅</th><th>當日成交額 (50日均額｜量比)</th><th>距 21EMA</th><th>參考停損</th><th>圖表</th></tr></thead>
-      <tbody><tr><td colspan="7" class="empty">今日無符合此定式之標的</td></tr></tbody>
+      <tbody>
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2033" target="_blank" class="stock-link"><strong>2033</strong> 佳大</a> <span class="tag sq">壓縮 9 天</span>
+                </td>
+                <td>71.0</td>
+                <td class="up">+5.03%</td>
+                <td>2,998 萬 <span class="sub">(50日均 1.92 億｜量比 0.15x)</span></td>
+                <td>0.51 ATR</td>
+                <td class="stop">66.13</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2033" target="_blank" class="btn">看圖</a></td>
+            </tr></tbody>
     </table>
   </div>
 
@@ -118,92 +117,40 @@
             <tr data-market="TWSE">
                 <td>
                   <span class="mkt twse">上市</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:6416" target="_blank" class="stock-link"><strong>6416</strong> 瑞祺電通</a>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:3715" target="_blank" class="stock-link"><strong>3715</strong> 定穎投控</a> <span class="tag sq">壓縮 4 天</span>
                 </td>
-                <td>169.5</td>
-                <td class="up">+0.59%</td>
-                <td>13.15 億 <span class="sub">(50日均 3.96 億｜量比 2.78x)</span></td>
-                <td>1.99 ATR</td>
-                <td class="stop">141.07</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:6416" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
-            <tr data-market="TPEX">
-                <td>
-                  <span class="mkt tpex">上櫃</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:6150" target="_blank" class="stock-link"><strong>6150</strong> 撼訊</a>
-                </td>
-                <td>89.0</td>
-                <td class="up">+2.77%</td>
-                <td>4.71 億 <span class="sub">(50日均 2.49 億｜量比 1.72x)</span></td>
-                <td>0.86 ATR</td>
-                <td class="stop">76.23</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:6150" target="_blank" class="btn">看圖</a></td>
+                <td>159.5</td>
+                <td class="up">+5.28%</td>
+                <td>50.23 億 <span class="sub">(50日均 27.68 億｜量比 1.68x)</span></td>
+                <td>0.49 ATR</td>
+                <td class="stop">138.1</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:3715" target="_blank" class="btn">看圖</a></td>
             </tr>
 
             <tr data-market="TWSE">
                 <td>
                   <span class="mkt twse">上市</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:5203" target="_blank" class="stock-link"><strong>5203</strong> 訊連</a>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:3533" target="_blank" class="stock-link"><strong>3533</strong> 嘉澤</a>
                 </td>
-                <td>71.9</td>
-                <td class="up">+9.94%</td>
-                <td>3.26 億 <span class="sub">(50日均 6,028 萬｜量比 4.72x)</span></td>
-                <td>1.86 ATR</td>
-                <td class="stop">62.67</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:5203" target="_blank" class="btn">看圖</a></td>
+                <td>1770.0</td>
+                <td class="down">-0.28%</td>
+                <td>12.27 億 <span class="sub">(50日均 22.44 億｜量比 0.52x)</span></td>
+                <td>1.02 ATR</td>
+                <td class="stop">1663.2</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:3533" target="_blank" class="btn">看圖</a></td>
             </tr>
 
             <tr data-market="TWSE">
                 <td>
                   <span class="mkt twse">上市</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:9933" target="_blank" class="stock-link"><strong>9933</strong> 中鼎</a>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2609" target="_blank" class="stock-link"><strong>2609</strong> 陽明</a>
                 </td>
-                <td>59.0</td>
-                <td class="up">+0.34%</td>
-                <td>2.95 億 <span class="sub">(50日均 7.44 億｜量比 0.36x)</span></td>
-                <td>0.74 ATR</td>
-                <td class="stop">53.06</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:9933" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
-            <tr data-market="TWSE">
-                <td>
-                  <span class="mkt twse">上市</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:6782" target="_blank" class="stock-link"><strong>6782</strong> 視陽</a>
-                </td>
-                <td>359.0</td>
-                <td class="up">+3.91%</td>
-                <td>2.71 億 <span class="sub">(50日均 2.07 億｜量比 1.08x)</span></td>
-                <td>2.0 ATR</td>
-                <td class="stop">329.67</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:6782" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
-            <tr data-market="TWSE">
-                <td>
-                  <span class="mkt twse">上市</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2006" target="_blank" class="stock-link"><strong>2006</strong> 東和鋼鐵</a>
-                </td>
-                <td>89.5</td>
-                <td class="up">+0.90%</td>
-                <td>2.31 億 <span class="sub">(50日均 1.45 億｜量比 1.55x)</span></td>
-                <td>1.25 ATR</td>
-                <td class="stop">85.04</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2006" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
-            <tr data-market="TPEX">
-                <td>
-                  <span class="mkt tpex">上櫃</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:7717" target="_blank" class="stock-link"><strong>7717</strong> 萊德光電-KY</a>
-                </td>
-                <td>761.0</td>
-                <td class="up">+2.42%</td>
-                <td>2.19 億 <span class="sub">(50日均 6.72 億｜量比 0.27x)</span></td>
-                <td>1.3 ATR</td>
-                <td class="stop">675.18</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:7717" target="_blank" class="btn">看圖</a></td>
+                <td>60.4</td>
+                <td class="up">+0.33%</td>
+                <td>5.07 億 <span class="sub">(50日均 9.06 億｜量比 0.55x)</span></td>
+                <td>1.15 ATR</td>
+                <td class="stop">57.91</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2609" target="_blank" class="btn">看圖</a></td>
             </tr>
 
             <tr data-market="TWSE">
@@ -211,76 +158,141 @@
                   <span class="mkt twse">上市</span>
                   <a href="https://tw.tradingview.com/chart/?symbol=TWSE:1229" target="_blank" class="stock-link"><strong>1229</strong> 聯華</a>
                 </td>
-                <td>41.95</td>
-                <td class="down">-0.24%</td>
-                <td>1.99 億 <span class="sub">(50日均 1.14 億｜量比 1.68x)</span></td>
-                <td>1.1 ATR</td>
-                <td class="stop">40.19</td>
+                <td>41.9</td>
+                <td class="down">-0.12%</td>
+                <td>2.21 億 <span class="sub">(50日均 1.15 億｜量比 1.85x)</span></td>
+                <td>0.93 ATR</td>
+                <td class="stop">40.29</td>
                 <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:1229" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
-            <tr data-market="TPEX">
-                <td>
-                  <span class="mkt tpex">上櫃</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:3685" target="_blank" class="stock-link"><strong>3685</strong> 元創精密</a>
-                </td>
-                <td>37.65</td>
-                <td class="up">+0.13%</td>
-                <td>1.43 億 <span class="sub">(50日均 9,063 萬｜量比 1.37x)</span></td>
-                <td>1.47 ATR</td>
-                <td class="stop">36.33</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:3685" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
-            <tr data-market="TPEX">
-                <td>
-                  <span class="mkt tpex">上櫃</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:6418" target="_blank" class="stock-link"><strong>6418</strong> 詠昇</a>
-                </td>
-                <td>44.8</td>
-                <td class="up">+9.94%</td>
-                <td>1.16 億 <span class="sub">(50日均 5,692 萬｜量比 1.92x)</span></td>
-                <td>1.69 ATR</td>
-                <td class="stop">38.26</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:6418" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
-            <tr data-market="TPEX">
-                <td>
-                  <span class="mkt tpex">上櫃</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:8415" target="_blank" class="stock-link"><strong>8415</strong> 大國鋼</a>
-                </td>
-                <td>53.0</td>
-                <td class="up">+0.19%</td>
-                <td>5,922 萬 <span class="sub">(50日均 1.17 億｜量比 0.43x)</span></td>
-                <td>1.74 ATR</td>
-                <td class="stop">49.4</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:8415" target="_blank" class="btn">看圖</a></td>
-            </tr>
-
-            <tr data-market="TPEX">
-                <td>
-                  <span class="mkt tpex">上櫃</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:6425" target="_blank" class="stock-link"><strong>6425</strong> 易發</a>
-                </td>
-                <td>74.6</td>
-                <td class="up">+2.05%</td>
-                <td>4,597 萬 <span class="sub">(50日均 1.24 億｜量比 0.37x)</span></td>
-                <td>0.68 ATR</td>
-                <td class="stop">64.44</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:6425" target="_blank" class="btn">看圖</a></td>
             </tr>
 
             <tr data-market="TWSE">
                 <td>
                   <span class="mkt twse">上市</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2504" target="_blank" class="stock-link"><strong>2504</strong> 國產</a> <span class="tag sq">壓縮 3 天</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2597" target="_blank" class="stock-link"><strong>2597</strong> 潤弘</a> <span class="tag sq">壓縮 4 天</span>
                 </td>
-                <td>33.0</td>
-                <td class="up">+0.61%</td>
-                <td>4,120 萬 <span class="sub">(50日均 6,089 萬｜量比 0.66x)</span></td>
-                <td>1.34 ATR</td>
-                <td class="stop">31.52</td>
+                <td>202.0</td>
+                <td class="up">+4.39%</td>
+                <td>2.12 億 <span class="sub">(50日均 1.24 億｜量比 1.59x)</span></td>
+                <td>1.04 ATR</td>
+                <td class="stop">184.86</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2597" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:6782" target="_blank" class="stock-link"><strong>6782</strong> 視陽</a>
+                </td>
+                <td>361.0</td>
+                <td class="up">+0.56%</td>
+                <td>2.05 億 <span class="sub">(50日均 2.10 億｜量比 0.8x)</span></td>
+                <td>1.97 ATR</td>
+                <td class="stop">329.93</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:6782" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:4566" target="_blank" class="stock-link"><strong>4566</strong> 時碩工業</a>
+                </td>
+                <td>73.6</td>
+                <td class="up">+2.08%</td>
+                <td>1.87 億 <span class="sub">(50日均 2.76 億｜量比 0.71x)</span></td>
+                <td>1.01 ATR</td>
+                <td class="stop">69.2</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:4566" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:1477" target="_blank" class="stock-link"><strong>1477</strong> 聚陽</a>
+                </td>
+                <td>292.0</td>
+                <td class="up">+0.52%</td>
+                <td>1.58 億 <span class="sub">(50日均 5.00 億｜量比 0.26x)</span></td>
+                <td>1.61 ATR</td>
+                <td class="stop">281.65</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:1477" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:3305" target="_blank" class="stock-link"><strong>3305</strong> 昇貿</a> <span class="tag sq">壓縮 5 天</span>
+                </td>
+                <td>107.5</td>
+                <td class="up">+1.90%</td>
+                <td>1.46 億 <span class="sub">(50日均 3.41 億｜量比 0.42x)</span></td>
+                <td>0.52 ATR</td>
+                <td class="stop">101.47</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:3305" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:6957" target="_blank" class="stock-link"><strong>6957</strong> 裕慶-KY</a>
+                </td>
+                <td>461.0</td>
+                <td class="up">+4.54%</td>
+                <td>1.21 億 <span class="sub">(50日均 2.57 億｜量比 0.46x)</span></td>
+                <td>0.14 ATR</td>
+                <td class="stop">401.94</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:6957" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2207" target="_blank" class="stock-link"><strong>2207</strong> 和泰車</a>
+                </td>
+                <td>563.0</td>
+                <td class="down">-0.18%</td>
+                <td>9,236 萬 <span class="sub">(50日均 1.96 億｜量比 0.45x)</span></td>
+                <td>1.27 ATR</td>
+                <td class="stop">536.58</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2207" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2501" target="_blank" class="stock-link"><strong>2501</strong> 國建</a> <span class="tag sq">壓縮 1 天</span>
+                </td>
+                <td>22.55</td>
+                <td class="up">+0.67%</td>
+                <td>8,928 萬 <span class="sub">(50日均 5,850 萬｜量比 1.44x)</span></td>
+                <td>0.89 ATR</td>
+                <td class="stop">21.38</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2501" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:1215" target="_blank" class="stock-link"><strong>1215</strong> 卜蜂</a>
+                </td>
+                <td>108.0</td>
+                <td class="up">+0.47%</td>
+                <td>7,310 萬 <span class="sub">(50日均 6,445 萬｜量比 1.1x)</span></td>
+                <td>1.72 ATR</td>
+                <td class="stop">103.77</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:1215" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2504" target="_blank" class="stock-link"><strong>2504</strong> 國產</a>
+                </td>
+                <td>33.5</td>
+                <td class="up">+1.52%</td>
+                <td>6,399 萬 <span class="sub">(50日均 6,115 萬｜量比 1.0x)</span></td>
+                <td>1.8 ATR</td>
+                <td class="stop">31.99</td>
                 <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2504" target="_blank" class="btn">看圖</a></td>
             </tr>
 
@@ -289,25 +301,38 @@
                   <span class="mkt twse">上市</span>
                   <a href="https://tw.tradingview.com/chart/?symbol=TWSE:5522" target="_blank" class="stock-link"><strong>5522</strong> 遠雄</a>
                 </td>
-                <td>65.7</td>
-                <td class="up">+1.39%</td>
-                <td>3,652 萬 <span class="sub">(50日均 5,711 萬｜量比 0.6x)</span></td>
-                <td>1.57 ATR</td>
-                <td class="stop">61.94</td>
+                <td>65.5</td>
+                <td class="down">-0.30%</td>
+                <td>3,920 萬 <span class="sub">(50日均 5,741 萬｜量比 0.64x)</span></td>
+                <td>1.35 ATR</td>
+                <td class="stop">61.8</td>
                 <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:5522" target="_blank" class="btn">看圖</a></td>
             </tr>
 
-            <tr data-market="TPEX">
+            <tr data-market="TWSE">
                 <td>
-                  <span class="mkt tpex">上櫃</span>
-                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:5209" target="_blank" class="stock-link"><strong>5209</strong> 新鼎</a>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:1210" target="_blank" class="stock-link"><strong>1210</strong> 大成</a>
                 </td>
-                <td>210.5</td>
-                <td class="up">+0.48%</td>
-                <td>3,083 萬 <span class="sub">(50日均 5,752 萬｜量比 0.52x)</span></td>
-                <td>0.46 ATR</td>
-                <td class="stop">191.56</td>
-                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:5209" target="_blank" class="btn">看圖</a></td>
+                <td>52.4</td>
+                <td class="">+0.00%</td>
+                <td>3,604 萬 <span class="sub">(50日均 7,127 萬｜量比 0.5x)</span></td>
+                <td>0.55 ATR</td>
+                <td class="stop">51.08</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:1210" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TWSE">
+                <td>
+                  <span class="mkt twse">上市</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TWSE:2033" target="_blank" class="stock-link"><strong>2033</strong> 佳大</a> <span class="tag sq">壓縮 9 天</span>
+                </td>
+                <td>71.0</td>
+                <td class="up">+5.03%</td>
+                <td>2,998 萬 <span class="sub">(50日均 1.92 億｜量比 0.15x)</span></td>
+                <td>0.51 ATR</td>
+                <td class="stop">66.13</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2033" target="_blank" class="btn">看圖</a></td>
             </tr></tbody>
     </table>
   </div>
