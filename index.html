@@ -51,7 +51,7 @@
 <div class="container">
   <header>
     <h1>📊 台股上市櫃波段雷達（駕馭交易定式）</h1>
-    <div class="meta">資料日期：2026-12-24 ｜ 掃描 604 檔 ｜ 更新時間：2026-12-26 00:00 (UTC+8)</div>
+    <div class="meta">資料日期：2026-12-24 ｜ 掃描 953 檔 ｜ 更新時間：2026-12-29 03:26 (UTC+8)</div>
   </header>
 
   <div class="market-bar">
@@ -61,9 +61,9 @@
 
   <div class="controls">
     <div class="tabs">
-      <button class="tab-btn active" onclick="showTab('fire', this)">🔥 擠牌點火・帶量 (1)</button>
+      <button class="tab-btn active" onclick="showTab('fire', this)">🔥 擠牌點火・帶量 (2)</button>
       <button class="tab-btn" onclick="showTab('sq', this)">⏳ 擠牌蓄勢・量縮 (1)</button>
-      <button class="tab-btn" onclick="showTab('prop', this)">🚀 推進器拉回 (17)</button>
+      <button class="tab-btn" onclick="showTab('prop', this)">🚀 推進器拉回 (20)</button>
     </div>
     <div class="filters">
       <button class="flt-btn active" onclick="filterMarket('ALL', this)">全部</button>
@@ -76,6 +76,19 @@
     <table>
       <thead><tr><th>個股</th><th>收盤價</th><th>漲跌幅</th><th>當日成交額 (50日均額｜量比)</th><th>距 21EMA</th><th>參考停損</th><th>圖表</th></tr></thead>
       <tbody>
+            <tr data-market="TPEX">
+                <td>
+                  <span class="mkt tpex">上櫃</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:4147" target="_blank" class="stock-link"><strong>4147</strong> 中裕</a> <span class="tag warn">⚠️ 正乖離大</span>
+                </td>
+                <td>73.0</td>
+                <td class="up">+0.83%</td>
+                <td>3.04 億 <span class="sub">(50日均 9,044 萬｜量比 2.83x)</span></td>
+                <td>2.68 ATR</td>
+                <td class="stop">64.11</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:4147" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
             <tr data-market="TWSE">
                 <td>
                   <span class="mkt twse">上市</span>
@@ -125,6 +138,19 @@
                 <td>0.49 ATR</td>
                 <td class="stop">138.1</td>
                 <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:3715" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TPEX">
+                <td>
+                  <span class="mkt tpex">上櫃</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:8069" target="_blank" class="stock-link"><strong>8069</strong> 元太</a>
+                </td>
+                <td>145.0</td>
+                <td class="up">+1.40%</td>
+                <td>13.66 億 <span class="sub">(50日均 15.42 億｜量比 0.83x)</span></td>
+                <td>1.01 ATR</td>
+                <td class="stop">133.65</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:8069" target="_blank" class="btn">看圖</a></td>
             </tr>
 
             <tr data-market="TWSE">
@@ -203,6 +229,19 @@
                 <td>1.01 ATR</td>
                 <td class="stop">69.2</td>
                 <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:4566" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TPEX">
+                <td>
+                  <span class="mkt tpex">上櫃</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:3594" target="_blank" class="stock-link"><strong>3594</strong> 磐儀</a>
+                </td>
+                <td>50.0</td>
+                <td class="up">+2.04%</td>
+                <td>1.60 億 <span class="sub">(50日均 4,060 萬｜量比 3.66x)</span></td>
+                <td>1.7 ATR</td>
+                <td class="stop">48.16</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:3594" target="_blank" class="btn">看圖</a></td>
             </tr>
 
             <tr data-market="TWSE">
@@ -294,6 +333,19 @@
                 <td>1.8 ATR</td>
                 <td class="stop">31.99</td>
                 <td><a href="https://tw.tradingview.com/chart/?symbol=TWSE:2504" target="_blank" class="btn">看圖</a></td>
+            </tr>
+
+            <tr data-market="TPEX">
+                <td>
+                  <span class="mkt tpex">上櫃</span>
+                  <a href="https://tw.tradingview.com/chart/?symbol=TPEX:3379" target="_blank" class="stock-link"><strong>3379</strong> 彬台</a>
+                </td>
+                <td>31.95</td>
+                <td class="up">+9.98%</td>
+                <td>4,974 萬 <span class="sub">(50日均 5,301 萬｜量比 0.94x)</span></td>
+                <td>0.53 ATR</td>
+                <td class="stop">28.71</td>
+                <td><a href="https://tw.tradingview.com/chart/?symbol=TPEX:3379" target="_blank" class="btn">看圖</a></td>
             </tr>
 
             <tr data-market="TWSE">
